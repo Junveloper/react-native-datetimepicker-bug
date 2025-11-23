@@ -39,7 +39,7 @@ function DatePickerModal({
   sheetStyle,
 }: PickerModalProps) {
   return (
-    <Modal transparent animationType="slide" visible={visible} onRequestClose={onClose}>
+    <Modal transparent animationType="fade" visible={visible} onRequestClose={onClose}>
       <View style={styles.overlay}>
         <View style={[styles.sheet, sheetStyle]}>
           <DateTimePicker
@@ -175,17 +175,16 @@ const styles = StyleSheet.create({
   overlay: {
     flex: 1,
     backgroundColor: 'rgba(0,0,0,0.3)',
-    justifyContent: 'flex-end',
+    justifyContent: 'center',
+    alignItems: 'center',
   },
   sheet: {
     backgroundColor: '#fff',
     paddingVertical: 12,
     paddingHorizontal: 16,
-    borderTopLeftRadius: 16,
-    borderTopRightRadius: 16,
+    borderRadius: 16,
     gap: 12,
-    width: SHEET_WIDTH,
-    alignSelf: 'center',
+    width: SHEET_WIDTH * 0.9,
   },
   closeButton: {
     alignSelf: 'flex-end',
